@@ -1,0 +1,19 @@
+{
+  "name": "Canyon Surfers 3D - גלישה",
+  "short_name": "Surf 3D",
+  "description": "משחק גלישה בתלת־ממד: גלים, צינורות, אייר, תחרויות וספונסרים.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b3a5a",
+  "theme_color": "#0b3a5a",
+  "categories": ["games"],
+  "icons": [
+    { "src": "/the_boaz_games/icons/icon-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/the_boaz_games/icons/icon-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/the_boaz_games/icons/icon-maskable-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
